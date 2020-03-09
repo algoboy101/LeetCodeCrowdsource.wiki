@@ -1,4 +1,7 @@
-## 认领列表
+#认领列表
+* 项目链接：https://github.com/algoboy101/LeetCodeCrowdsource
+* 文档链接：http://leetcode.xuezhisd.top/
+
 
 1 两数之和（xuezhisd）
 
