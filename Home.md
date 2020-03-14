@@ -1,10 +1,17 @@
-# 认领列表
+# 项目信息
 * 项目链接：https://github.com/algoboy101/LeetCodeCrowdsource
 * 文档链接：http://leetcode.xuezhisd.top/
 
-**如果你要做第N道题目，请在后面写上自己的名字。**
+# 认领列表
+* 优先完成题目：
+  * [HOT100](http://leetcode.xuezhisd.top/tags/HOT100/)
+  * [标签: 力扣精选算法 | LeetCodeCrowdsource](http://leetcode.xuezhisd.top/tags/%E5%8A%9B%E6%89%A3%E7%B2%BE%E9%80%89%E7%AE%97%E6%B3%95/)
+  * [精选TOP面试题](http://leetcode.xuezhisd.top/tags/%E7%B2%BE%E9%80%89TOP%E9%9D%A2%E8%AF%95%E9%A2%98/)
+  * [腾讯精选练习](http://leetcode.xuezhisd.top/tags/%E8%85%BE%E8%AE%AF%E7%B2%BE%E9%80%89%E7%BB%83%E4%B9%A0/)
+* 认领方法：
+  * **如果你要做第N道题目，请在后面写上自己的名字。**
 
-| 索引 | 题目 | 申请人 |
+| 索引 | 题目 | 认领人 |
 |---|---|---|
 | 0001 | [两数之和](http://leetcode.xuezhisd.top/post/6132329a.html) | algoboy101 |
 | 0002 | [两数相加](http://leetcode.xuezhisd.top/post/1f87f5dc.html) | algoboy101 |
