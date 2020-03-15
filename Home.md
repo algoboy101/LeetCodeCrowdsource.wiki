@@ -19,8 +19,8 @@
 | 0004 | [寻找两个有序数组的中位数](http://leetcode.xuezhisd.top/post/beeaf9e5.html) | |
 | 0005 | [最长回文子串](http://leetcode.xuezhisd.top/post/d06d5dcc.html) |  |
 | 0006 | [Z 字形变换](http://leetcode.xuezhisd.top/post/bf39889f.html) |  |
-| 0007 | [整数反转](http://leetcode.xuezhisd.top/post/24a97166.html) |  |
-| 0008 | [字符串转换整数 (atoi)](http://leetcode.xuezhisd.top/post/96ad172a.html) |  |
+| 0007 | [整数反转](http://leetcode.xuezhisd.top/post/24a97166.html) | chenbinbin |
+| 0008 | [字符串转换整数 (atoi)](http://leetcode.xuezhisd.top/post/96ad172a.html) | chenbinbin |
 | 0009 | [回文数](http://leetcode.xuezhisd.top/post/52979bae.html) |  |
 | 0010 | [正则表达式匹配](http://leetcode.xuezhisd.top/post/2833a726.html) |  |
 | 0011 | [盛最多水的容器](http://leetcode.xuezhisd.top/post/7e5c130c.html) |  |
@@ -29,7 +29,7 @@
 | 0014 | [最长公共前缀](http://leetcode.xuezhisd.top/post/f0dcb164.html) |  |
 | 0015 | [三数之和](http://leetcode.xuezhisd.top/post/ff854e08.html) |  |
 | 0016 | [最接近的三数之和](http://leetcode.xuezhisd.top/post/f9f84d3b.html) |  |
-| 0017 | [电话号码的字母组合](http://leetcode.xuezhisd.top/post/d7048d6c.html) |  |
+| 0017 | [电话号码的字母组合](http://leetcode.xuezhisd.top/post/d7048d6c.html) | chenbinbin |
 | 0018 | [四数之和](http://leetcode.xuezhisd.top/post/a40bc868.html) |  |
 | 0019 | [删除链表的倒数第N个节点](http://leetcode.xuezhisd.top/post/b85f80d1.html) |  |
 | 0020 | [有效的括号](http://leetcode.xuezhisd.top/post/f7e14fbb.html) |  |
