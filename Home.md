@@ -65,7 +65,7 @@
 | 0050 | [Pow(x, n)](http://leetcode.xuezhisd.top/post/f02e0f90.html) |  |
 | 0051 | [N皇后](http://leetcode.xuezhisd.top/post/2e9a3ae8.html) |  |
 | 0052 | [N皇后 II](http://leetcode.xuezhisd.top/post/c6ffdb51.html) |  |
-| 0053 | [最大子序和](http://leetcode.xuezhisd.top/post/24baa144.html) |  |
+| 0053 | [最大子序和](http://leetcode.xuezhisd.top/post/24baa144.html) | algoboy101 |
 | 0054 | [螺旋矩阵](http://leetcode.xuezhisd.top/post/fc3748c5.html) |  |
 | 0055 | [跳跃游戏](http://leetcode.xuezhisd.top/post/91d96283.html) |  |
 | 0056 | [合并区间](http://leetcode.xuezhisd.top/post/301091fb.html) |  |
@@ -132,7 +132,7 @@
 | 0117 | [填充每个节点的下一个右侧节点指针 II](http://leetcode.xuezhisd.top/post/4b30aff5.html) |  |
 | 0118 | [杨辉三角](http://leetcode.xuezhisd.top/post/a9e8ea0d.html) |  |
 | 0119 | [杨辉三角 II](http://leetcode.xuezhisd.top/post/47dc6bd.html) |  |
-| 0120 | [三角形最小路径和](http://leetcode.xuezhisd.top/post/8e415ec4.html) |  |
+| 0120 | [三角形最小路径和](http://leetcode.xuezhisd.top/post/8e415ec4.html) | algoboy101 |
 | 0121 | [买卖股票的最佳时机](http://leetcode.xuezhisd.top/post/fda68ef5.html) |  |
 | 0122 | [买卖股票的最佳时机 II](http://leetcode.xuezhisd.top/post/9b1a2141.html) |  |
 | 0123 | [买卖股票的最佳时机 III](http://leetcode.xuezhisd.top/post/f8c02ca8.html) |  |
