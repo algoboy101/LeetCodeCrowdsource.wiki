@@ -51,15 +51,15 @@
 | 0036 | [有效的数独](http://leetcode.xuezhisd.top/post/6ed6a24.html) |  |
 | 0037 | [解数独](http://leetcode.xuezhisd.top/post/72bf2e6.html) |  |
 | 0038 | [外观数列](http://leetcode.xuezhisd.top/post/98acd11.html) |  |
-| 0039 | [组合总和](http://leetcode.xuezhisd.top/post/dd61a707.html) |  |
-| 0040 | [组合总和 II](http://leetcode.xuezhisd.top/post/85366c94.html) |  |
+| 0039 | [组合总和](http://leetcode.xuezhisd.top/post/dd61a707.html) | chenbinbin |
+| 0040 | [组合总和 II](http://leetcode.xuezhisd.top/post/85366c94.html) | chenbinbin |
 | 0041 | [缺失的第一个正数](http://leetcode.xuezhisd.top/post/7334e291.html) |  |
 | 0042 | [接雨水](http://leetcode.xuezhisd.top/post/5a077ae6.html) |  |
 | 0043 | [字符串相乘](http://leetcode.xuezhisd.top/post/6e4d7dfc.html) |  |
 | 0044 | [通配符匹配](http://leetcode.xuezhisd.top/post/37d61498.html) |  |
 | 0045 | [跳跃游戏 II](http://leetcode.xuezhisd.top/post/75e2d4cf.html) |  |
-| 0046 | [全排列](http://leetcode.xuezhisd.top/post/2d4fc1f8.html) |  |
-| 0047 | [全排列 II](http://leetcode.xuezhisd.top/post/df19d129.html) |  |
+| 0046 | [全排列](http://leetcode.xuezhisd.top/post/2d4fc1f8.html) | chenbinbin |
+| 0047 | [全排列 II](http://leetcode.xuezhisd.top/post/df19d129.html) | chenbinbin |
 | 0048 | [旋转图像](http://leetcode.xuezhisd.top/post/bb2f5592.html) |  |
 | 0049 | [字母异位词分组](http://leetcode.xuezhisd.top/post/14dc069e.html) |  |
 | 0050 | [Pow(x, n)](http://leetcode.xuezhisd.top/post/f02e0f90.html) |  |
