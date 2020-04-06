@@ -31,7 +31,7 @@
 | 0016 | [最接近的三数之和](http://leetcode.xuezhisd.top/post/f9f84d3b.html) |  |
 | 0017 | [电话号码的字母组合](http://leetcode.xuezhisd.top/post/d7048d6c.html) | chenbinbin |
 | 0018 | [四数之和](http://leetcode.xuezhisd.top/post/a40bc868.html) |  |
-| 0019 | [删除链表的倒数第N个节点](http://leetcode.xuezhisd.top/post/b85f80d1.html) |  |
+| 0019 | [删除链表的倒数第N个节点](http://leetcode.xuezhisd.top/post/b85f80d1.html) | DavidHuangN |
 | 0020 | [有效的括号](http://leetcode.xuezhisd.top/post/f7e14fbb.html) |  |
 | 0021 | [合并两个有序链表](http://leetcode.xuezhisd.top/post/76deca13.html) |  |
 | 0022 | [括号生成](http://leetcode.xuezhisd.top/post/6e0ee040.html) |  |
