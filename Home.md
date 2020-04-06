@@ -18,7 +18,7 @@
 | 0003 | [无重复字符的最长子串](http://leetcode.xuezhisd.top/post/7fdefa6b.html) | algoboy101 |
 | 0004 | [寻找两个有序数组的中位数](http://leetcode.xuezhisd.top/post/beeaf9e5.html) | |
 | 0005 | [最长回文子串](http://leetcode.xuezhisd.top/post/d06d5dcc.html) |  |
-| 0006 | [Z 字形变换](http://leetcode.xuezhisd.top/post/bf39889f.html) |  |
+| 0006 | [Z 字形变换](http://leetcode.xuezhisd.top/post/bf39889f.html) | DavidHuangN |
 | 0007 | [整数反转](http://leetcode.xuezhisd.top/post/24a97166.html) | chenbinbin |
 | 0008 | [字符串转换整数 (atoi)](http://leetcode.xuezhisd.top/post/96ad172a.html) | chenbinbin |
 | 0009 | [回文数](http://leetcode.xuezhisd.top/post/52979bae.html) | DavidHuangN |
