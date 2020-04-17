@@ -36,7 +36,7 @@
 | 0021 | [合并两个有序链表](http://leetcode.xuezhisd.top/post/76deca13.html) | DavidHuangN |
 | 0022 | [括号生成](http://leetcode.xuezhisd.top/post/6e0ee040.html) |  |
 | 0023 | [合并K个排序链表](http://leetcode.xuezhisd.top/post/e826b70f.html) |  |
-| 0024 | [两两交换链表中的节点](http://leetcode.xuezhisd.top/post/8b7b7fa4.html) |  |
+| 0024 | [两两交换链表中的节点](http://leetcode.xuezhisd.top/post/8b7b7fa4.html) | DavidHuangN |
 | 0025 | [K 个一组翻转链表](http://leetcode.xuezhisd.top/post/1725f142.html) |  |
 | 0026 | [删除排序数组中的重复项](http://leetcode.xuezhisd.top/post/49588ac0.html) |  |
 | 0027 | [移除元素](http://leetcode.xuezhisd.top/post/db610cb4.html) |  |
