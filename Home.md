@@ -41,14 +41,14 @@
 | 0026 | [删除排序数组中的重复项](http://leetcode.xuezhisd.top/post/49588ac0.html) | DavidHuangN  |
 | 0027 | [移除元素](http://leetcode.xuezhisd.top/post/db610cb4.html) | DavidHuangN  |
 | 0028 | [实现 strStr()](http://leetcode.xuezhisd.top/post/e92fc7c8.html) | DavidHuangN  |
-| 0029 | [两数相除](http://leetcode.xuezhisd.top/post/294b0aae.html) |  |
+| 0029 | [两数相除](http://leetcode.xuezhisd.top/post/294b0aae.html) | DavidHuangN   |
 | 0030 | [串联所有单词的子串](http://leetcode.xuezhisd.top/post/9fbf807a.html) |  |
-| 0031 | [下一个排列](http://leetcode.xuezhisd.top/post/d0c03b62.html) |  |
+| 0031 | [下一个排列](http://leetcode.xuezhisd.top/post/d0c03b62.html) | DavidHuangN  |
 | 0032 | [最长有效括号](http://leetcode.xuezhisd.top/post/f0a58da3.html) |  |
 | 0033 | [搜索旋转排序数组](http://leetcode.xuezhisd.top/post/84a3c834.html) |  |
 | 0034 | [在排序数组中查找元素的第一个和最后一个位置](http://leetcode.xuezhisd.top/post/ec5b185d.html) |  |
 | 0035 | [搜索插入位置](http://leetcode.xuezhisd.top/post/f1d2484d.html) |  |
-| 0036 | [有效的数独](http://leetcode.xuezhisd.top/post/6ed6a24.html) |  |
+| 0036 | [有效的数独](http://leetcode.xuezhisd.top/post/6ed6a24.html) | DavidHuangN |
 | 0037 | [解数独](http://leetcode.xuezhisd.top/post/72bf2e6.html) |  |
 | 0038 | [外观数列](http://leetcode.xuezhisd.top/post/98acd11.html) |  |
 | 0039 | [组合总和](http://leetcode.xuezhisd.top/post/dd61a707.html) | chenbinbin |
