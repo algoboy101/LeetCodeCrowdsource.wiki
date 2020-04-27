@@ -47,7 +47,7 @@
 | 0032 | [最长有效括号](http://leetcode.xuezhisd.top/post/f0a58da3.html) |  |
 | 0033 | [搜索旋转排序数组](http://leetcode.xuezhisd.top/post/84a3c834.html) |  |
 | 0034 | [在排序数组中查找元素的第一个和最后一个位置](http://leetcode.xuezhisd.top/post/ec5b185d.html) |  |
-| 0035 | [搜索插入位置](http://leetcode.xuezhisd.top/post/f1d2484d.html) |  |
+| 0035 | [搜索插入位置](http://leetcode.xuezhisd.top/post/f1d2484d.html) | DavidHuangN |
 | 0036 | [有效的数独](http://leetcode.xuezhisd.top/post/6ed6a24.html) | DavidHuangN |
 | 0037 | [解数独](http://leetcode.xuezhisd.top/post/72bf2e6.html) |  |
 | 0038 | [外观数列](http://leetcode.xuezhisd.top/post/98acd11.html) |  |
