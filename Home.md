@@ -11,8 +11,8 @@
 * 认领方法：
   * **如果你要做第N道题目，请在后面写上自己的名字。**
 
-| 索引 | 题目 | 认领人 |
-|---|---|---|
+| 索引 | 题目 | 认领人 | 状态 |
+|---|---|---| --- |
 | 0001 | [两数之和](http://leetcode.xuezhisd.top/post/6132329a.html) | algoboy101 |
 | 0002 | [两数相加](http://leetcode.xuezhisd.top/post/1f87f5dc.html) | algoboy101 |
 | 0003 | [无重复字符的最长子串](http://leetcode.xuezhisd.top/post/7fdefa6b.html) | algoboy101 |
