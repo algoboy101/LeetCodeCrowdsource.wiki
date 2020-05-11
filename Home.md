@@ -19,8 +19,8 @@
 | 0004 | [寻找两个有序数组的中位数](http://leetcode.xuezhisd.top/post/beeaf9e5.html) | |
 | 0005 | [最长回文子串](http://leetcode.xuezhisd.top/post/d06d5dcc.html) | chenwenwen |
 | 0006 | [Z 字形变换](http://leetcode.xuezhisd.top/post/bf39889f.html) | DavidHuangN |
-| 0007 | [整数反转](http://leetcode.xuezhisd.top/post/24a97166.html) | chenbinbin |
-| 0008 | [字符串转换整数 (atoi)](http://leetcode.xuezhisd.top/post/96ad172a.html) | chenbinbin |
+| 0007 | [整数反转](http://leetcode.xuezhisd.top/post/24a97166.html) | chenbinbin | done |
+| 0008 | [字符串转换整数 (atoi)](http://leetcode.xuezhisd.top/post/96ad172a.html) | chenbinbin | done |
 | 0009 | [回文数](http://leetcode.xuezhisd.top/post/52979bae.html) | DavidHuangN |
 | 0010 | [正则表达式匹配](http://leetcode.xuezhisd.top/post/2833a726.html) |  |
 | 0011 | [盛最多水的容器](http://leetcode.xuezhisd.top/post/7e5c130c.html) |  |
@@ -29,7 +29,7 @@
 | 0014 | [最长公共前缀](http://leetcode.xuezhisd.top/post/f0dcb164.html) | DavidHuangN |
 | 0015 | [三数之和](http://leetcode.xuezhisd.top/post/ff854e08.html) | DavidHuangN  |
 | 0016 | [最接近的三数之和](http://leetcode.xuezhisd.top/post/f9f84d3b.html) |  |
-| 0017 | [电话号码的字母组合](http://leetcode.xuezhisd.top/post/d7048d6c.html) | chenbinbin |
+| 0017 | [电话号码的字母组合](http://leetcode.xuezhisd.top/post/d7048d6c.html) | chenbinbin | done |
 | 0018 | [四数之和](http://leetcode.xuezhisd.top/post/a40bc868.html) |  |
 | 0019 | [删除链表的倒数第N个节点](http://leetcode.xuezhisd.top/post/b85f80d1.html) | DavidHuangN |
 | 0020 | [有效的括号](http://leetcode.xuezhisd.top/post/f7e14fbb.html) | DavidHuangN |
@@ -51,15 +51,15 @@
 | 0036 | [有效的数独](http://leetcode.xuezhisd.top/post/6ed6a24.html) | DavidHuangN |
 | 0037 | [解数独](http://leetcode.xuezhisd.top/post/72bf2e6.html) |  |
 | 0038 | [外观数列](http://leetcode.xuezhisd.top/post/98acd11.html) |  |
-| 0039 | [组合总和](http://leetcode.xuezhisd.top/post/dd61a707.html) | chenbinbin |
-| 0040 | [组合总和 II](http://leetcode.xuezhisd.top/post/85366c94.html) | chenbinbin |
+| 0039 | [组合总和](http://leetcode.xuezhisd.top/post/dd61a707.html) | chenbinbin | doing |
+| 0040 | [组合总和 II](http://leetcode.xuezhisd.top/post/85366c94.html) | chenbinbin | doing |
 | 0041 | [缺失的第一个正数](http://leetcode.xuezhisd.top/post/7334e291.html) |  |
 | 0042 | [接雨水](http://leetcode.xuezhisd.top/post/5a077ae6.html) |  |
 | 0043 | [字符串相乘](http://leetcode.xuezhisd.top/post/6e4d7dfc.html) |  |
 | 0044 | [通配符匹配](http://leetcode.xuezhisd.top/post/37d61498.html) |  |
 | 0045 | [跳跃游戏 II](http://leetcode.xuezhisd.top/post/75e2d4cf.html) |  |
-| 0046 | [全排列](http://leetcode.xuezhisd.top/post/2d4fc1f8.html) | chenbinbin |
-| 0047 | [全排列 II](http://leetcode.xuezhisd.top/post/df19d129.html) | chenbinbin |
+| 0046 | [全排列](http://leetcode.xuezhisd.top/post/2d4fc1f8.html) | chenbinbin | doing |
+| 0047 | [全排列 II](http://leetcode.xuezhisd.top/post/df19d129.html) | chenbinbin | doing |
 | 0048 | [旋转图像](http://leetcode.xuezhisd.top/post/bb2f5592.html) |  |
 | 0049 | [字母异位词分组](http://leetcode.xuezhisd.top/post/14dc069e.html) |  |
 | 0050 | [Pow(x, n)](http://leetcode.xuezhisd.top/post/f02e0f90.html) |  |
