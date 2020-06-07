@@ -52,7 +52,7 @@
 | 0037 | [解数独](http://leetcode.xuezhisd.top/post/72bf2e6.html) |  |
 | 0038 | [外观数列](http://leetcode.xuezhisd.top/post/98acd11.html) |  |
 | 0039 | [组合总和](http://leetcode.xuezhisd.top/post/dd61a707.html) | chenbinbin | done |
-| 0040 | [组合总和 II](http://leetcode.xuezhisd.top/post/85366c94.html) | chenbinbin | doing |
+| 0040 | [组合总和 II](http://leetcode.xuezhisd.top/post/85366c94.html) | chenbinbin | done |
 | 0041 | [缺失的第一个正数](http://leetcode.xuezhisd.top/post/7334e291.html) |  |
 | 0042 | [接雨水](http://leetcode.xuezhisd.top/post/5a077ae6.html) |  |
 | 0043 | [字符串相乘](http://leetcode.xuezhisd.top/post/6e4d7dfc.html) |  |
