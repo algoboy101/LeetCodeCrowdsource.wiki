@@ -58,7 +58,7 @@
 | 0043 | [字符串相乘](http://leetcode.xuezhisd.top/post/6e4d7dfc.html) |  |
 | 0044 | [通配符匹配](http://leetcode.xuezhisd.top/post/37d61498.html) |  |
 | 0045 | [跳跃游戏 II](http://leetcode.xuezhisd.top/post/75e2d4cf.html) |  |
-| 0046 | [全排列](http://leetcode.xuezhisd.top/post/2d4fc1f8.html) | chenbinbin | doing |
+| 0046 | [全排列](http://leetcode.xuezhisd.top/post/2d4fc1f8.html) | chenbinbin | done |
 | 0047 | [全排列 II](http://leetcode.xuezhisd.top/post/df19d129.html) | chenbinbin | doing |
 | 0048 | [旋转图像](http://leetcode.xuezhisd.top/post/bb2f5592.html) |  |
 | 0049 | [字母异位词分组](http://leetcode.xuezhisd.top/post/14dc069e.html) |  |
