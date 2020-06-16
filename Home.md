@@ -899,7 +899,7 @@
 | 0884 | [两句话中的不常见单词](http://leetcode.xuezhisd.top/post/470db395.html) |  |
 | 0885 | [螺旋矩阵 III](http://leetcode.xuezhisd.top/post/8fd198d9.html) |  |
 | 0886 | [可能的二分法](http://leetcode.xuezhisd.top/post/c4feeb4e.html) |  |
-| 0887 | [鸡蛋掉落](http://leetcode.xuezhisd.top/post/469138e6.html) | chenbinbin | doing |
+| 0887 | [鸡蛋掉落](http://leetcode.xuezhisd.top/post/469138e6.html) | chenbinbin | done |
 | 0888 | [公平的糖果交换](http://leetcode.xuezhisd.top/post/43336714.html) |  |
 | 0889 | [根据前序和后序遍历构造二叉树](http://leetcode.xuezhisd.top/post/b8aebc95.html) |  |
 | 0890 | [查找和替换模式](http://leetcode.xuezhisd.top/post/c2f10592.html) |  |
